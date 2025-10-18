@@ -1,0 +1,12 @@
+##Cryptic Message Decoderrr
+Overview
+
+The Cryptic Message Decoder is a simple Java console application that takes a positive integer input from the user and computes a "decrypted code" based on specific digits of the number.
+
+The program extracts:
+
+The first and last digits to calculate their product
+
+The second and second-last digits to calculate their sum
+
+It then concatenates the product and the sum to form the final decrypted code.
